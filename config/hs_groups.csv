@@ -1,0 +1,9 @@
+group,label,hs6,base_year,source
+MAGNET,Permanent magnets (850511),850511,2024,"Downstream of rare earths; Alfaro, Fadinger, Schymik and Virananda (NBER w33877), fn. 1"
+GRAPHITE,"Graphite (2504, 380110)",250410;250490;380110,2022,China export control of December 2023
+MEM,Memory chips (854232),854232,2023,"Bonnet, Ciani and Zaurino (JRC 2025), App. A"
+GA_GE,"Gallium, germanium, etc. (811292)",811292,2022,China export control of August 2023 (mixed heading of several minor metals)
+WAFER,Doped wafers (381800),381800,2021,"Bonnet, Ciani and Zaurino (JRC 2025), App. A"
+REE,"Rare earths (2805.30, 2846)",280530;284610;284690,2024,"Alfaro, Fadinger, Schymik and Virananda (NBER w33877)"
+SME,Semiconductor equipment (8486 etc.),848610;848620;848640;848690;903082;903141,2021,"Bonnet, Ciani and Zaurino (JRC 2025), App. A, keeping codes whose description names semiconductors"
+PROC,Processors and controllers (854231),854231,2021,"Bonnet, Ciani and Zaurino (JRC 2025), App. A"

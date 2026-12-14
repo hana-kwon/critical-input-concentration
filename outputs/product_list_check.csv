@@ -1,0 +1,18 @@
+code,group,description
+280530,REE,"Earth-metals, rare: scandium and yttrium, whether or not intermixed or interalloyed"
+284610,REE,Cerium compounds
+284690,REE,"Compounds, inorganic or organic (excluding cerium), of rare-earth metals, of yttrium, scandium or of mixtures of these metals"
+850511,MAGNET,"Magnets: permanent magnets and articles intended to become permanent magnets after magnetisation, of metal"
+250410,GRAPHITE,"Graphite: natural, in powder or in flakes"
+250490,GRAPHITE,"Graphite: natural, in other forms, excluding powder or flakes"
+380110,GRAPHITE,Graphite: artificial
+811292,GA_GE,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders"
+848610,SME,Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers
+848620,SME,Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor devices or of electronic integrated circuits
+848640,SME,"Machines and apparatus of a kind used solely or principally for the manufacture or repair of masks and reticles, assembling semiconductor devices or electronic integrated circuits, or for lifting, handling, loading or unloading items of heading 8486"
+848690,SME,Machines and apparatus of heading 8486: parts and accessories
+903082,SME,Instruments and apparatus: for measuring or checking semiconductor wafers or devices
+903141,SME,"Optical instruments and appliances: for inspecting semiconductor wafers or devices or for inspecting photomasks or reticles used in manufacturing semiconductor devices, n.e.c. in chapter 90"
+381800,WAFER,"Chemical elements: doped for use in electronics, in the form of discs, wafers or similar forms: chemical compounds doped for use in electronics"
+854231,PROC,"Electronic integrated circuits: processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits"
+854232,MEM,Electronic integrated circuits: memories

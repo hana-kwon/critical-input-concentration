@@ -1,0 +1,9 @@
+group,base_year,label,removed,share_lost,n_half,n_importers
+MAGNET,2024,Permanent magnets (850511),China,0.6435535125228183,104,210
+GRAPHITE,2022,"Graphite (2504, 380110)",China,0.5734622383657937,37,172
+MEM,2023,Memory chips (854232),Korea,0.3378946656163865,5,204
+GA_GE,2022,"Gallium, germanium, etc. (811292)",China,0.3108998033252194,12,85
+WAFER,2021,Doped wafers (381800),Japan,0.3010726027915019,2,177
+REE,2024,"Rare earths (2805.30, 2846)",Myanmar,0.2646704622658635,1,138
+SME,2021,Semiconductor equipment (8486 etc.),Japan,0.25098896778405033,1,201
+PROC,2021,Processors and controllers (854231),Taiwan,0.17067137160108858,2,211
